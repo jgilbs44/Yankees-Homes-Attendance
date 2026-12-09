@@ -1,6 +1,6 @@
 # Yankees Home Attendance, 2022–2025
 
-I looked at attendance for 324 Yankees regular-season home games from 2022 through 2025. My goal was to see which games drew smaller crowds and when the Yankees’ marketing and ticket sales team might want to try a promotion.
+I looked at attendance for 324 Yankees regular season home games from 2022 through 2025. My goal was to see which games drew smaller crowds and when the Yankees’ marketing and ticket sales team might want to try a promotion.
 
 ## Questions
 
@@ -13,8 +13,8 @@ I looked at attendance for 324 Yankees regular-season home games from 2022 throu
 
 - `yankees_home_games.csv` — Game dates, visiting teams, attendance, and other details for the 324 home games.
 - `James Gilby's Final Project Last Milestone.ipynb` — My Jupyter Notebook with the data cleaning, Python analysis, charts, and conclusions.
-- `Yankees_Attendance_Summary.pdf` — My summary of what I found and my recommendation for the Yankees’ marketing team.
--  `Yankees Attendance Presentation Slides.pptx` — My final presentation on Yankees home attendance and my recommendation for a Monday ticket promotion.
+- `Final Project Summary.pdf` — My one page summary of the findings and my recommendation for the Yankees’ marketing team.
+- `Yankees Attendance Presentation.pptx` — My presentation on Yankees home attendance and the proposed Monday ticket promotion.
 
 ## Sources
 
